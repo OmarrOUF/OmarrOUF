@@ -17,7 +17,6 @@ I design and develop full-stack platforms that transform traditional conference 
 ## 🌐 Online Presence
 
 - 🌍 Personal Website: https://omarouf.netlify.app  
-- 🔗 Alternative Site: https://omarmohamedawadouf.com  
 - 💼 LinkedIn: https://www.linkedin.com/in/omar-ouf/  
 - 🧠 GitHub: https://github.com/OmarrOUF  
 
