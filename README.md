@@ -1,83 +1,19 @@
-# Omar Mohamed Awad Ouf
+# Omar Ouf
 
-Software Architect | Founder of GOOBA | SaaS Systems Builder
-
+Software Architect
 ---
 
-## 👋 About Me
+## ABOUT ME
 
-I’m **Omar Mohamed Awad Ouf**, a software architect and founder of **GOOBA**, building scalable SaaS infrastructure for Model United Nations (MUN) organizations and modern educational systems.
+I’m Omar Awad Ouf, a software architect and founder of GOOBA
 
-I design and develop full-stack platforms that transform traditional conference management into automated, data-driven digital ecosystems.
+I design and develop full-stack applications that turn complex operations into fast and efficient operations.
 
 📍 Based in Alexandria, Egypt
 
----
+## CONTACT
 
-## 🌐 Online Presence
-
-- 🌍 Personal Website: https://omarouf.netlify.app  
-- 💼 LinkedIn: https://www.linkedin.com/in/omar-ouf/  
-- 🧠 GitHub: https://github.com/OmarrOUF  
-
----
-
-## 🚀 Projects
-
-### 🔷 GOOBA MUN SaaS Platform
-A multi-tenant SaaS platform built to manage Model United Nations conferences globally with automation, scalability, and structured workflows.
-
-🔗 https://gooba-mun.web.app/
-
----
-
-### 🔷 CMDMNU System
-A full conference management system handling delegate registration, committee assignment, and event logistics.
-
-🔗 https://cmdmnu.site/
-
----
-
-### 🔷 MIANU SM III Website
-A high-performance event platform designed for real-time updates, communication, and conference operations.
-
-🔗 https://mianu-sm.com/
-
----
-
-## 🧠 Interests
-
-- Quantum Networking
-- International Economics
-- Distributed Systems
-- SaaS Architecture
-- AI-powered infrastructure systems
-
----
-
-## ♟️ Hobbies
-
-- Chess
-- Piano
-
----
-
-## ⚙️ What I Do
-
-- SaaS System Architecture
-- Full-Stack Development
-- Backend & Database Design
-- Scalable Educational Platforms
-- MUN Digital Infrastructure
-
----
-
-## 🌍 Vision
-
-To build the global infrastructure layer for Model United Nations — transforming conferences into fully digital, intelligent, and scalable systems.
-
----
-
-## 📫 Contact
-
-Feel free to connect via LinkedIn or explore my work through my website.
+Feel free to connect via LinkedIn or through my website.
+  - Personal Website: https://omarouf.netlify.app  
+  - LinkedIn: https://www.linkedin.com/in/omar-ouf/  
+  - GitHub: https://github.com/OmarrOUF  
